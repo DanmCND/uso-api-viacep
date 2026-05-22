@@ -1,0 +1,12 @@
+const { app, BrowserWindow } = require("electron")
+
+function createWin() {
+    const win = new BrowserWindow({
+        width: 800,
+        heigth: 600,
+    })
+
+    win.loadFile("index.html")
+}
+
+app.whenReady().then(createWin)
